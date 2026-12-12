@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+    <name>Reply Actor</name>
+    <key>replyactor</key>
+    <state>stable</state>
+    <description>
+        <short>
+            <fr><![CDATA[Qui répond à un ticket, un changement ou un problème sans y être nommé devient observateur, ou technicien s'il le choisit.]]></fr>
+            <en><![CDATA[Whoever answers a ticket, a change or a problem without being on it becomes an observer, or a technician if they choose so.]]></en>
+        </short>
+        <long>
+            <fr><![CDATA[Quand une personne qui n'est pas nommée sur un ticket, un changement ou un problème ouvre le formulaire de réponse, un encadré lui propose de devenir observateur (par défaut) ou technicien.
+<br />Elle reçoit ensuite les réponses suivantes comme tout acteur.
+<br />Les autres observateurs ne reçoivent pas de mail « nouvel observateur ».
+<br />L'API, le collecteur et les scripts ne sont pas concernés.]]></fr>
+            <en><![CDATA[When someone who is not named on a ticket, a change or a problem opens the answer form, a box offers to make them an observer (default) or a technician.
+<br />They then get the next answers like any actor.
+<br />Other observers do not receive a "new observer" mail.
+<br />API, mail collector and scripts are not affected.]]></en>
+        </long>
+    </description>
+    <homepage>https://github.com/eltison/replyactor</homepage>
+    <download>https://github.com/eltison/replyactor/releases</download>
+    <issues>https://github.com/eltison/replyactor/issues</issues>
+    <readme>https://raw.githubusercontent.com/eltison/replyactor/main/README.md</readme>
+    <authors>
+        <author>Laurent Tison</author>
+    </authors>
+    <versions>
+        <version>
+            <num>0.1.0</num>
+            <compatibility>~11.0</compatibility>
+            <download_url>https://github.com/eltison/replyactor/releases/download/0.1.0/glpi-replyactor-0.1.0.tar.bz2</download_url>
+        </version>
+    </versions>
+    <langs>
+        <lang>en_GB</lang>
+        <lang>fr_FR</lang>
+    </langs>
+    <license><![CDATA[GPL v3+]]></license>
+    <tags>
+        <fr>
+            <tag>helpdesk</tag>
+            <tag>notifications</tag>
+        </fr>
+        <en>
+            <tag>helpdesk</tag>
+            <tag>notifications</tag>
+        </en>
+    </tags>
+</root>

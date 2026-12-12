@@ -1,0 +1,28 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: replyactor 0.1.0\n"
+"Report-Msgid-Bugs-To: https://github.com/eltison/replyactor/issues\n"
+"Language: fr_FR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: src/FollowupActor.php
+#, php-format
+msgid "You are not on this %s. If you reply, you become:"
+msgstr "Vous n'êtes pas sur ce %s. Si vous répondez, vous devenez :"
+
+#: src/FollowupActor.php
+msgid "Observer"
+msgstr "Observateur"
+
+#: src/FollowupActor.php
+#, php-format
+msgid "Technician (I handle the %s)"
+msgstr "Technicien (je traite le %s)"
+
+#: src/FollowupActor.php
+#, php-format
+msgid "You are not on this %s. If you reply, you will be added as an observer."
+msgstr "Vous n'êtes pas sur ce %s. Si vous répondez, vous y serez ajouté comme observateur."
